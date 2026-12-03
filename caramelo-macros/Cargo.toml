@@ -12,6 +12,9 @@ keywords = ["testing", "assertions", "matchers"]
 publish = true
 rust-version.workspace = true
 
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(tarpaulin)'] }
+
 [package.metadata.docs.rs]
 all-features = true
 
