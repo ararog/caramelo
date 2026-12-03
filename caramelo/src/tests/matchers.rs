@@ -593,6 +593,7 @@ fn test_each_failure() {
 #[test]
 fn test_match_custom() {
     let data = MyStruct { value: 5 };
+    #[allow(clippy::match_like_matches_macro)]
     expect(data).to_have(custom(
         |val| match val {
             MyStruct { value } if *value == 5i32 => true,
@@ -606,6 +607,7 @@ fn test_match_custom() {
 #[should_panic(expected = "Expected MyStruct { value: 5 } to have value 5")]
 fn test_match_custom_failure() {
     let data = MyStruct { value: 5 };
+    #[allow(clippy::match_like_matches_macro)]
     expect(data).to_have(custom(
         |val| match val {
             MyStruct { value } if *value == 10i32 => true,
