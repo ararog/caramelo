@@ -23,14 +23,14 @@ json = ["dep:sonic-rs", "dep:serde_json", "dep:jsonpath-rust"]
 xml = ["dep:simdxml", "dep:serde", "dep:serde-xml-rs"]
 
 [dependencies]
-bytes = { version = "1.12.1", optional = true }
-http = { version = "1.5.0", optional = true }
-http-body = { version = "1.0.1", optional = true }
-http-body-util = { version = "0.1.5", optional = true }
-jsonpath-rust = { version = "1.0.11", optional = true }
-regex = "1.13.1"
-serde = { version = "1.0.219", optional = true }
-serde_json = { version = "1.0.150", optional = true }
-serde-xml-rs = { version = "0.8.2", optional = true }
-simdxml = { version = "0.2.1", optional = true }
-sonic-rs = { version = "0.5.10", optional = true }
+bytes = { workspace = true, optional = true }
+http = { workspace = true, optional = true }
+http-body = { workspace = true, optional = true }
+http-body-util = { workspace = true, optional = true }
+jsonpath-rust = { workspace = true, optional = true }
+regex.workspace = true
+serde = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+serde-xml-rs = { workspace = true, optional = true }
+simdxml = { workspace = true, optional = true }
+sonic-rs = { workspace = true, optional = true }
