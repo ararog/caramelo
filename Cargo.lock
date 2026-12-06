@@ -49,7 +49,7 @@ checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 
 [[package]]
 name = "caramelo"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "bytes",
  "http",
@@ -66,7 +66,7 @@ dependencies = [
 
 [[package]]
 name = "caramelo-macros"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "caramelo",
  "proc-macro2",
