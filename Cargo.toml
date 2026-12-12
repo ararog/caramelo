@@ -17,7 +17,7 @@ rust-version = "1.75.0"
 
 [workspace.dependencies]
 bytes = { version = "1.12.1" }
-caramelo = { path = "caramelo" }
+caramelo = { path = "caramelo", version = "0.1.6" }
 http = { version = "1.6.0" }
 http-body = { version = "1.1.0" }
 http-body-util = { version = "0.1.5" }
@@ -25,8 +25,8 @@ jsonpath-rust = { version = "1.0.11" }
 proc-macro2 = "1.0.106"
 regex = "1.13.1"
 quote = "1.0.45"
-serde = { version = "1.0.219" }
-serde_json = { version = "1.0.150" }
+serde = { version = "1.0.230" }
+serde_json = { version = "1.0.157" }
 serde-xml-rs = { version = "0.8.2" }
 simdxml = { version = "0.2.1" }
 sonic-rs = { version = "0.5.10" }
