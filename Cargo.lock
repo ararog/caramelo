@@ -49,7 +49,7 @@ checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 
 [[package]]
 name = "caramelo"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "bytes",
  "http",
