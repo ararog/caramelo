@@ -17,7 +17,7 @@ rust-version = "1.75.0"
 
 [workspace.dependencies]
 bytes = { version = "1.12.1" }
-caramelo = { path = "caramelo", version = "0.1.6" }
+caramelo = { path = "caramelo", version = "0.1.7" }
 http = { version = "1.6.0" }
 http-body = { version = "1.1.0" }
 http-body-util = { version = "0.1.5" }
