@@ -26,6 +26,8 @@ jobs:
 
       - name: Install nextest
         uses: taiki-e/install-action@51c268ee29348c1f87ff4ce6500d09caad05a999
+        with:
+          tool: cargo-nextest
 
       - name: Install mold linker
         uses: rui314/setup-mold@v1
