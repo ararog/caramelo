@@ -29,9 +29,6 @@ jobs:
         with:
           tool: cargo-nextest
 
-      - name: Install mold linker
-        uses: rui314/setup-mold@v1
-
       - name: Run all tests
         run: |
           cargo nextest run

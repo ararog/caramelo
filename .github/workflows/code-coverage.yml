@@ -7,6 +7,26 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE*'
+      - '.gitignore'
+      - '.gitattributes'
+      - '.editorconfig'
+      - '.vscode/**'
+      - '.idea/**'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/PULL_REQUEST_TEMPLATE.md'
+      - '.github/FUNDING.yml'
+      - '.github/CODEOWNERS'
+      - '.github/workflows/audit.yml'
+      - '.github/workflows/code-coverage.yml'
+      - '.github/workflows/codeql.yml'
+      - '.github/workflows/dep_review.yml'
+      - '.github/workflows/release-plz.yml'
+      - '.github/workflows/unused.yml'
+      - '.github/workflows/zizmor.yml'
 
 jobs:
   cover:
@@ -27,7 +47,7 @@ jobs:
             persist-credentials: false
             submodules: true
       - name: Install Protoc
-        uses: arduino/setup-protoc@v3
+        uses: arduino/setup-protoc@c65c819552d16ad3c9b72d9dfd5ba5237b9c906b
       - name: Install Redis
         run: |
           apt-get update
